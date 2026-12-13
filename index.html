@@ -4,11 +4,34 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#f7f0e5">
-  <meta name="description" content="Pães artesanais, empadas, bolos, tortas e salgados feitos com carinho. Faça sua encomenda pelo WhatsApp.">
+  <meta name="description" content="Conheça a Um Salto no Sabor: pães artesanais, bolos, empadas e salgados preparados com carinho. Consulte opções e faça sua encomenda pelo WhatsApp.">
+  <meta name="robots" content="index,follow">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:site_name" content="Um Salto no Sabor">
+  <meta property="og:title" content="Um Salto no Sabor | Confeitaria artesanal">
+  <meta property="og:description" content="Pães artesanais, bolos, empadas e salgados preparados com carinho. Consulte o cardápio e encomende pelo WhatsApp.">
+  <meta property="og:image" content="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&amp;fit=crop&amp;w=1200&amp;q=85">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Um Salto no Sabor | Confeitaria artesanal">
+  <meta name="twitter:description" content="Pães artesanais, bolos, empadas e salgados preparados com carinho.">
+  <meta name="twitter:image" content="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&amp;fit=crop&amp;w=1200&amp;q=85">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='29' fill='%23f7f0e5' stroke='%23bd8a58' stroke-width='2'/%3E%3Ctext x='32' y='43' font-size='38' text-anchor='middle' fill='%23704632' font-family='Georgia'%3EA%3C/text%3E%3C/svg%3E">
   <title>Um Salto no Sabor | Confeitaria</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Bakery",
+    "name": "Um Salto no Sabor",
+    "description": "Confeitaria com pães artesanais, bolos, empadas e salgados.",
+    "telephone": "+5512997420690",
+    "email": "salto.nosabor@gmail.com",
+    "sameAs": ["https://www.instagram.com/saltonosabor/"]
+  }
+  </script>
   <style>
     :root{
       --cream:#f7f0e5;--paper:#fffaf2;--ink:#35251f;--muted:#806e61;
@@ -133,6 +156,13 @@
     .reveal{opacity:0;transform:translateY(28px);transition:opacity .75s ease,transform .75s ease}
     .reveal.visible{opacity:1;transform:translateY(0)}
     .delay-1{transition-delay:.12s}.delay-2{transition-delay:.24s}
+    :focus-visible{outline:3px solid var(--caramel);outline-offset:4px}
+    [hidden]{display:none!important}
+    .image-fallback{background:linear-gradient(135deg,#eadbc7,#f7f0e5);position:relative;min-height:120px}
+    .image-fallback:after{content:"Imagem temporariamente indisponível";position:absolute;inset:0;display:grid;place-items:center;padding:16px;color:var(--brown);font-size:12px;text-align:center}
+    .share-button{display:inline-flex;justify-content:center;align-items:center;width:100%;margin-top:12px;padding:13px 18px;border:1px solid #c7ad91;background:transparent;color:var(--brown);font:600 11px var(--sans);letter-spacing:.1em;text-transform:uppercase;cursor:pointer;transition:background .2s,transform .2s}
+    .share-button:hover{background:#f4ecdf;transform:translateY(-2px)}
+    .share-feedback{min-height:1.5em;margin:8px 0 0!important;font-size:11px!important;color:var(--sage)!important}
     @media(max-width:900px){
       header{padding:0 5%}.hero-copy{padding-left:9%;padding-right:6%}.section{padding:82px 6%}
       .hero{min-height:610px}.hero-visual{padding-right:5%}.hero-photo{min-height:550px}
@@ -208,7 +238,7 @@
       <div class="brand-mark">A</div>
       <div><div class="brand-name">Um Salto no Sabor</div><div class="brand-sub">Confeitaria</div></div>
     </a>
-    <button class="menu-toggle" aria-label="Abrir menu" aria-expanded="false">☰</button>
+    <button class="menu-toggle" type="button" aria-label="Abrir menu" aria-controls="nav" aria-expanded="false">☰</button>
     <nav id="nav">
       <a href="#inicio">Início</a><a href="#especialidades">Especialidades</a><a href="#cardapio">Cardápio</a><a href="#historia">Nossa essência</a><a href="#contato">Contato</a>
       <a class="nav-cta" href="https://wa.me/5512997420690?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Casa%20Aurora." target="_blank" rel="noopener">Fazer encomenda ↗</a>
@@ -228,7 +258,7 @@
         <div class="hero-note"><span class="tiny-stars">★★★★★</span><span>Feito à mão, com ingredientes escolhidos com carinho</span></div>
       </div>
       <div class="hero-visual">
-        <div class="hero-photo"><img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=1200&q=88" alt="Pães artesanais recém-assados em uma mesa"></div>
+        <div class="hero-photo"><img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=1200&q=88" alt="Pães artesanais recém-assados em uma mesa" width="1200" height="900" decoding="async" loading="eager" fetchpriority="high"></div>
         <div class="floating-note"><strong>O cheirinho que acolhe.</strong><span>Receitas especiais para deixar seu dia mais gostoso.</span></div>
         <div class="hero-stamp"><div><b>Feito</b>com afeto<br>desde sempre</div></div>
       </div>
@@ -242,15 +272,15 @@
       </div>
       <div class="categories">
         <a class="category reveal" href="#cardapio" data-filter-link="paes">
-          <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=900&q=85" alt="Pães artesanais recém-assados">
+          <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=900&q=85" alt="Pães artesanais recém-assados" width="1200" height="900" decoding="async" loading="eager" fetchpriority="high">
           <div class="category-copy"><small>Fresquinhos e especiais</small><h3>Pães artesanais</h3><p>O começo perfeito para qualquer dia.</p></div><span class="category-arrow">↗</span>
         </a>
         <a class="category reveal delay-1" href="#cardapio" data-filter-link="bolos">
-          <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=900&q=85" alt="Bolo decorado">
+          <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=900&q=85" alt="Bolo decorado" width="900" height="700" decoding="async" loading="lazy">
           <div class="category-copy"><small>Doces e salgados</small><h3>Bolos</h3><p>Para celebrar, compartilhar e aproveitar.</p></div><span class="category-arrow">↗</span>
         </a>
         <a class="category reveal delay-2" href="#cardapio" data-filter-link="salgados">
-          <img src="https://images.unsplash.com/photo-1601050690597-df0568f70950?auto=format&fit=crop&w=900&q=85" alt="Salgados assados">
+          <img src="https://images.unsplash.com/photo-1601050690597-df0568f70950?auto=format&fit=crop&w=900&q=85" alt="Salgados assados" width="900" height="700" decoding="async" loading="lazy">
           <div class="category-copy"><small>Delícias assadas</small><h3>Salgados</h3><p>Empadas, esfirras, pastéis e muito mais.</p></div><span class="category-arrow">↗</span>
         </a>
       </div>
@@ -263,13 +293,13 @@
         <p>Conheça alguns dos nossos queridinhos. Para consultar sabores, tamanhos e disponibilidade, fale com a gente.</p>
       </div>
       <div class="filter-row reveal" role="group" aria-label="Filtrar produtos">
-        <button class="filter active" data-filter="todos">Todos</button>
-        <button class="filter" data-filter="paes">Pães</button>
-        <button class="filter" data-filter="bolos">Bolos</button>
-        <button class="filter" data-filter="salgados">Salgados</button>
+        <button type="button" class="filter active" data-filter="todos">Todos</button>
+        <button type="button" class="filter" data-filter="paes">Pães</button>
+        <button type="button" class="filter" data-filter="bolos">Bolos</button>
+        <button type="button" class="filter" data-filter="salgados">Salgados</button>
       </div>
       <div class="products">
-        <article class="product reveal" data-category="paes"><div class="product-photo"><img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=700&q=85" alt="Pães artesanais dourados"><span class="product-tag">Feitos com carinho</span></div><div class="product-info">
+        <article class="product reveal" data-category="paes"><div class="product-photo"><img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=700&q=85" alt="Pães artesanais dourados" width="1200" height="900" decoding="async" loading="eager" fetchpriority="high"><span class="product-tag">Feitos com carinho</span></div><div class="product-info">
           <div class="product-top"><h3>Pães artesanais</h3><button class="bread-toggle" type="button" aria-expanded="false" aria-controls="bread-options">Ver opções <span class="toggle-icon">＋</span></button></div>
           <div class="bread-options" id="bread-options">
             <div class="bread-group"><h4>Pães tradicionais</h4><ul><li><span>Pão de batata</span></li><li><span>Pão de mandioca</span></li><li><span>Pão de leite</span></li><li><span>Pão de cenoura</span></li><li><span>Pão de ervas</span></li></ul><p class="group-note">5 unidades — R$ 9,00 · 10 unidades — R$ 15,00</p></div>
@@ -279,7 +309,7 @@
           </div>
           <a class="order-link bread-order" href="https://wa.me/5512997420690?text=Ol%C3%A1!%20Quero%20encomendar%20p%C3%A3es%20artesanais." target="_blank" rel="noopener">Encomendar <span>↗</span></a>
         </div></article>
-        <article class="product reveal delay-1" data-category="salgados"><div class="product-photo"><img src="https://images.unsplash.com/photo-1601050690597-df0568f70950?auto=format&fit=crop&w=700&q=85" alt="Empadas e salgados assados"><span class="product-tag">Uma delícia</span></div><div class="product-info">
+        <article class="product reveal delay-1" data-category="salgados"><div class="product-photo"><img src="https://images.unsplash.com/photo-1601050690597-df0568f70950?auto=format&fit=crop&w=700&q=85" alt="Empadas e salgados assados" width="900" height="700" decoding="async" loading="lazy"><span class="product-tag">Uma delícia</span></div><div class="product-info">
           <div class="product-top"><h3>Empadas e empadões</h3><button class="bread-toggle" type="button" aria-expanded="false" aria-controls="empada-options">Ver opções <span class="toggle-icon">＋</span></button></div>
           <div class="bread-options" id="empada-options">
             <div class="bread-group"><h4>Empadinhas (festa)</h4><ul><li><span>100 unidades</span><span>R$ 120,00</span></li></ul></div>
@@ -288,7 +318,7 @@
           </div>
           <a class="order-link bread-order" href="https://wa.me/5512997420690?text=Ol%C3%A1!%20Quero%20encomendar%20empadas%20ou%20empad%C3%B5es." target="_blank" rel="noopener">Encomendar <span>↗</span></a>
         </div></article>
-        <article class="product reveal delay-2" data-category="bolos"><div class="product-photo"><img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=700&q=85" alt="Bolos variados"><span class="product-tag">Para adoçar o dia</span></div><div class="product-info">
+        <article class="product reveal delay-2" data-category="bolos"><div class="product-photo"><img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=700&q=85" alt="Bolos variados" width="900" height="700" decoding="async" loading="lazy"><span class="product-tag">Para adoçar o dia</span></div><div class="product-info">
           <div class="product-top"><h3>Bolos</h3><button class="bread-toggle" type="button" aria-expanded="false" aria-controls="bolo-options">Ver opções <span class="toggle-icon">＋</span></button></div>
           <div class="bread-options" id="bolo-options">
             <div class="bread-group"><h4>Sabores e preços</h4><ul>
@@ -307,14 +337,14 @@
           </div>
           <a class="order-link bread-order" href="https://wa.me/5512997420690?text=Ol%C3%A1!%20Quero%20encomendar%20bolos." target="_blank" rel="noopener">Encomendar <span>↗</span></a>
         </div></article>
-        <article class="product reveal delay-2" data-category="salgados"><div class="product-photo"><img src="https://images.unsplash.com/photo-1601050690117-94f5f6fa8bd7?auto=format&fit=crop&w=700&q=85" alt="Salgados assados variados"></div><div class="product-info">
+        <article class="product reveal delay-2" data-category="salgados"><div class="product-photo"><img src="https://images.unsplash.com/photo-1601050690117-94f5f6fa8bd7?auto=format&fit=crop&w=700&q=85" alt="Salgados assados variados" width="900" height="700" decoding="async" loading="lazy"></div><div class="product-info">
           <div class="product-top"><h3>Salgados Assados</h3><button class="bread-toggle" type="button" aria-expanded="false" aria-controls="assados-options">Ver opções <span class="toggle-icon">＋</span></button></div>
           <div class="bread-options" id="assados-options">
             <div class="bread-group"><h4>Opções</h4><ul><li><span>Barquinha</span></li><li><span>Empadinha de frango</span></li><li><span>Empadinha de queijo</span></li><li><span>Empadinha de palmito</span></li><li><span>Esfiha de carne</span></li><li><span>Esfiha de frango</span></li><li><span>Esfiha de pizza</span></li><li><span>Pastelzinho de forno</span></li></ul><p class="group-note">15 unidades — R$ 20,00 · 100 unidades — R$ 90,00</p></div>
           </div>
           <a class="order-link bread-order" href="https://wa.me/5512997420690?text=Ol%C3%A1!%20Quero%20encomendar%20salgados%20assados." target="_blank" rel="noopener">Encomendar <span>↗</span></a>
         </div></article>
-        <article class="product reveal" data-category="salgados"><div class="product-photo"><img src="https://r2.flowith.net/files/webp/G6M2O-bandeja_salgados_artesanais_index_1%401024x1024.webp" alt="Coxinhas douradas e bolinhas de queijo"></div><div class="product-info"><div class="product-top"><h3>Salgadinhos</h3><span class="price">Consulte</span></div><p>Perfeitos para festas, reuniões e momentos especiais.</p><a class="order-link" href="https://wa.me/5512997420690?text=Ol%C3%A1!%20Quero%20saber%20sobre%20os%20salgadinhos." target="_blank" rel="noopener">Quero esse <span>↗</span></a></div></article>
+        <article class="product reveal" data-category="salgados"><div class="product-photo"><img src="https://r2.flowith.net/files/webp/G6M2O-bandeja_salgados_artesanais_index_1%401024x1024.webp" alt="Coxinhas douradas e bolinhas de queijo" width="900" height="700" decoding="async" loading="lazy"></div><div class="product-info"><div class="product-top"><h3>Salgadinhos</h3><span class="price">Consulte</span></div><p>Perfeitos para festas, reuniões e momentos especiais.</p><a class="order-link" href="https://wa.me/5512997420690?text=Ol%C3%A1!%20Quero%20saber%20sobre%20os%20salgadinhos." target="_blank" rel="noopener">Quero esse <span>↗</span></a></div></article>
       </div>
       <p class="menu-footnote">* Fotos ilustrativas. Consulte sabores, valores, tamanhos e disponibilidade diretamente pelo WhatsApp.</p>
     </section>
@@ -376,6 +406,7 @@
     toggle.addEventListener('click', () => {
       const opened = nav.classList.toggle('open');
       toggle.setAttribute('aria-expanded', String(opened));
+      toggle.setAttribute('aria-label', opened ? 'Fechar menu' : 'Abrir menu');
       toggle.textContent = opened ? '×' : '☰';
     });
     nav.querySelectorAll('a').forEach(link => link.addEventListener('click', () => {
