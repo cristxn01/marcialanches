@@ -21,6 +21,16 @@
 - Links que abrem nova aba usam `rel="noopener noreferrer"`.
 - Respeitada a preferência por movimento reduzido e incluído fallback quando `IntersectionObserver` não estiver disponível.
 
+## Reformulação visual aplicada
+
+- Atualizada a direção visual para uma composição editorial premium, com tipografia mais expressiva, hierarquia mais clara e maior respiro.
+- Reequilibrado o hero com texto de apresentação, imagem em destaque, moldura visual e elementos flutuantes.
+- Categorias com composição assimétrica em telas maiores e empilhamento responsivo em telas menores.
+- Cards de produtos com profundidade, sombras, microinterações e zoom suave nas imagens.
+- Refinados filtros, detalhes de opções, seção institucional, bloco de destaque, contato e rodapé.
+- Mantida a paleta creme, cacau, caramelo e dourado da marca.
+- Mantidas as funcionalidades existentes e as regras de movimento reduzido.
+
 ## Verificações estáticas executadas
 
 Na versão da branch após as alterações:
@@ -38,6 +48,8 @@ Na versão da branch após as alterações:
 | Links target=`_blank` sem proteção noopener/noreferrer | 0 |
 | Referências remanescentes a “Casa Aurora” | 0 |
 | Balanceamento simples de chaves CSS/JS | Sem diferença |
+
+Após a reformulação visual, a conferência estática foi repetida: 13 IDs sem duplicidade, 15 âncoras sem destino ausente, 9 imagens com texto alternativo e dimensões, nenhum link externo em nova aba sem proteção e chaves CSS balanceadas.
 
 Essas verificações são estáticas. Não equivalem a execução no navegador, validação completa de HTML/CSS/JavaScript, teste de acessibilidade automatizado ou medição de Core Web Vitals.
 
